@@ -1,0 +1,221 @@
+/* Style the video wrapper */
+.video-wrapper {
+    text-align: center;
+    margin: 20px 0;
+    padding: 10px;
+    background-color: #333;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    animation: fadeInVideo 2s ease-in-out; /* Add fade-in animation for video */
+  }
+  
+  /* Style the video element */
+  .video-wrapper video {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .video-wrapper video:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* Style the video caption */
+  .video-wrapper p {
+    font-size: 1.2em;
+    color: #fff;
+    margin-top: 10px;
+  }
+  
+  /* Keyframes for fade-in animation */
+  @keyframes fadeInVideo {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+/* Style the banner */
+.banner {
+    position: relative;
+    text-align: left;
+    color: white;
+}
+  
+/* Style the banner image */
+.banner img {
+    width: 100%;
+    height: auto;
+}
+  
+/* Style the text over the banner */
+.banner-text {
+    position: absolute;
+    top: 40%;
+    left: 23%;
+    transform: translate(-40%, -50%);
+    color: #ece634;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+    width: 55%;
+    font-style: initial;
+    font-size: 0.8em;
+    animation: fadeIn 3s ease-in-out; /* Add fade-in animation */
+}
+  
+/* Example of text styling */
+.banner-text h2 {
+    font-size: 2.5em;
+    margin: 0;
+}
+  
+.banner-text p {
+    font-size: 1.2em;
+    margin: 5px 0 0 0;
+}
+
+/* Keyframes for animation */
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+  
+/* Reset some default browser styles */
+body, h1, p, a {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+  
+/* Style the body */
+body {
+    background-color: #000;
+    color: #ffffff;
+    padding: 20px;
+}
+  
+/* Style the container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #333;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+}
+  
+/* Style the header */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+  
+/* Style for navigation */
+.navigation_wrapper {
+    display: flex;
+    justify-content: flex-end; /* Align items to the right */
+    gap: 10px;
+    background-color: #333;
+    padding: 10px 20px; /* Add padding for better alignment */
+}
+  
+.navigation_wrapper a {
+    color: #ece634;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 3px;
+}
+  
+.navigation_wrapper a:hover {
+    background-color: #555;
+}
+  
+/* Style the main heading */
+h1 {
+    font-size: 2em;
+    color: #ece634;
+}
+  
+/* Style paragraphs */
+p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+  
+/* Style links */
+a {
+    color: #007BFF;
+    text-decoration: none;
+}
+  
+/* Add some hover effects for links */
+a:hover {
+    text-decoration: underline;
+}
+  
+/* Style the clickable image */
+.gallery-link {
+    text-align: center;
+    margin: 20px 0;
+}
+  
+.gallery-link img {
+    max-width: 60%;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s; /* Enhanced hover effect */
+}
+  
+.gallery-link img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+  
+.gallery-link p {
+    margin-top: 10px;
+    font-size: 1.2em;
+    color: #ece634;
+}
+
+/* Style for gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.gallery-item {
+    width: calc(33.333% - 20px); /* 3 columns */
+    margin-bottom: 20px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.1); /* Zoom effect */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /* Shadow effect */
+}
+
+.gallery-item p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 1em;
+}
+
+
+#story-content {
+    padding: 20px;
+    background-color: #000000;
+    border: 1px solid #ddd;
+    margin-top: 20px;
+}
+
+
+

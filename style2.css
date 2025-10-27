@@ -1,0 +1,57 @@
+/* Style the body */
+body {
+    background-color: #000;
+    color: #ffffff;
+    padding: 20px;
+}
+
+/* Style the container */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #000000;
+    color: #ece634;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+  }
+  
+  /* Style the header */
+  header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  /* Style for gallery */
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  /* Style for gallery items */
+  .gallery-item {
+    width: calc(33.333% - 20px); /* 3 columns */
+    margin-bottom: 20px;
+  }
+  
+  .gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  
+  .gallery-item img:hover {
+    transform: scale(1.05);
+  }
+  
+  .gallery-item p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 1em;
+  }
+  
